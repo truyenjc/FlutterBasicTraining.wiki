@@ -18,4 +18,4 @@
 #### 4. Practice: Building complex UI
 - Build UI like design below
 
-![](https://github.com/truyenz/flutter-starter/blob/master/practice_building_layouts_design.PNG)
+![](https://github.com/truyenjc/FlutterBasicTraining/blob/master/resources/practice_building_layouts_design.png)
