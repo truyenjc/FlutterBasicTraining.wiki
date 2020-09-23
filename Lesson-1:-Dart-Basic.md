@@ -39,3 +39,11 @@ Learn Dart Programming, its basics and Fundamentals from scratch.
 - Understanding null safety
 - Safe calls with ```?.``` 
 - How to use ```??```, ```??=``` operators
+
+#### 9. Object Oriented Programming
+- Defining Class and creating Objects
+- Instance and field variables
+- Constructors: Default, Named, Parameterized
+- Inheritance and using constructors in Inheritance
+- Getter and Setter
+- Polymorphism
