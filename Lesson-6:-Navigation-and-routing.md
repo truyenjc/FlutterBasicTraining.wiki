@@ -16,3 +16,6 @@
 - Navigate with named routes
 - Pass arguments to a named route
 - Pop to a specified screen
+
+#### 4. Practice
+- Update later
