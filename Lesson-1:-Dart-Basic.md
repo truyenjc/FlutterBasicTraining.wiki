@@ -42,8 +42,7 @@ Learn Dart Programming, its basics and Fundamentals from scratch.
 
 #### 9. Object Oriented Programming
 - Defining Class and creating Objects
-- Instance and field variables
-- Constructors: Default, Named, Parameterized
-- Inheritance and using constructors in Inheritance
+- Constructors
+- Inheritanc, using constructors in Inheritance
 - Getter and Setter
 - Polymorphism
