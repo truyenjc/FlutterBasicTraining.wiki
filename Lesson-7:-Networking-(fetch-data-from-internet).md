@@ -1,4 +1,4 @@
-#### 1. Network Request with http package
+#### 1. Network Request with ```http``` package
 - Make a network request
 - Convert the response into a custom Dart object
 
