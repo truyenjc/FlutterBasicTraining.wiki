@@ -5,3 +5,4 @@
 #### 2. Practice: Build an app for searching users on GitHub
 - Get data from [Search users API](https://api.github.com/search/users?q=joe&page=1&per_page=10)
 - Display data to ListView
+- Load more users
