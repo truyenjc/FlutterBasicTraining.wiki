@@ -5,4 +5,5 @@
 - ListView.custom
 
 #### 2. Practice
-- Update later
+- Fake data and build layout like design below
+<img src="https://github.com/truyenjc/FlutterBasicTraining/blob/master/resources/Lesson%205/practice_listview.png" width="40%" height="40%">
