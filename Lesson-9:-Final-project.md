@@ -11,7 +11,9 @@
 - Flutter, Bloc, Firebase Authentication, Firestore
 
 ## Prototype:
-https://marvelapp.com/
+- Design prototype on https://marvelapp.com/
 
-## Example detail estimate:
+## Estimate:
+- Estimate and break tasks on JobChat
+- Example: 
 https://github.com/LobeSoftware/JobChat-Training/projects/1?fullscreen=true
