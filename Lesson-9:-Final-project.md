@@ -14,6 +14,6 @@
 - Design prototype on https://marvelapp.com/
 
 ## Estimate:
-- Estimate and break tasks on JobChat
+- Estimate and break tasks on **JobChat**
 - Example: 
 https://github.com/LobeSoftware/JobChat-Training/projects/1?fullscreen=true
