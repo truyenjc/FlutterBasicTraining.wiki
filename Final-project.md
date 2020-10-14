@@ -1,4 +1,3 @@
-# Final project description
 ## Requirement:
 - Authencation (login/register by email)
 - Add friend with email
