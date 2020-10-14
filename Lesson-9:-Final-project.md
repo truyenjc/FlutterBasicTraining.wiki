@@ -4,7 +4,7 @@
 - Add friend with email
 - List friends
 - Chat 1-1
-- Load more message
+- Load more messages
 - Send and display image message
 - UI: Bubble chat (my message, other message), Bottom sheet select image
 
